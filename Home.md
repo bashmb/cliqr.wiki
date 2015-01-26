@@ -12,8 +12,7 @@ List of team members (positions are flexible):
 * Brian Atwood - live ‘cluelesses’ module
 * Mike Bashour - democratic discussion module
 * Glenn Meyer - agile project manager, floats between both modules
-* Charles Milam - testing, documentation, democratic discussion module, 
-* github issue management
+* Charles Milam - testing, documentation, democratic discussion module, github issue management
 * Nora Neyland - CSS, floating between both modules
 
 Wireframes:
