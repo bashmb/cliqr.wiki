@@ -1,5 +1,3 @@
-Usage Vignettes
-
 * Christy, a college sophomore in Organic Chemistry with 175 other students realized she has gotten lost during today’s lecture. She ‘rewinds’ the live transcript of the lecture to try to catch up, realizes she still doesn’t quite get it, and clicks the “I’m Lost” button.
 
 * During the few minutes surrounding when Christy clicked “I’m Lost,” thirty other students also indicated that they were lost. Because the instructor had set the cluelessness threshold at 15%, the instructor pauses the lecture to quickly catch everybody up.
